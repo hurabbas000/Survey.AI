@@ -1,0 +1,9 @@
+@echo off
+echo Adding all files to Git...
+"C:\Program Files\Git\cmd\git.exe" add .
+echo Committing changes...
+"C:\Program Files\Git\cmd\git.exe" commit -m "Initial UI design commit"
+echo Pushing to GitHub...
+"C:\Program Files\Git\cmd\git.exe" push -u origin main
+echo Done!
+pause
